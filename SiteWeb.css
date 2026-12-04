@@ -1,0 +1,65 @@
+.rouge {
+	background-color:red;
+}
+.ecritEnRouge {color:red;}
+
+.cadre { 						/* Réglages cadres */
+  background-color: #34DED4;	/* Couleur Fond cadre */
+  border: 2px solid black;		/* Bordures cadre */
+  border-radius: 6px;			/* Arrondi cadres */
+  line-height: 70px;			/* Hauteur de ligne */
+  text-align: center;			/* Alignement centré */
+}
+
+.policeNoire {					/* Réglage police noire */
+	color:black;
+}
+
+.policeRouge {					/* Réglage police rouge */
+	color:red;
+}
+
+.policeJaune {					/* Réglage police jaune */
+	color:yellow;
+}
+
+.fondTransparent {				/* Réglage fond Transparent */
+	background-color:#34DED4;
+}
+.fondVert {						/* Réglage fond vert */
+	background-color:green;
+}
+
+.fondBleu {						/* Réglage fond bleu */
+	background-color:blue;
+}
+
+.cadreAGauche {					/* Cadrage à gauche du texte */
+	text-align:left;
+}
+
+.cadreADroite {					/* Cadrage à droite du texte */
+	text-align:right;
+}
+
+label{
+	font-weight:bold;			/* Gras sur les labels */
+	font-size:1,5em;			/* taille police */
+}
+
+.alignerVerticalHaut{
+	vertical-align:top;
+}
+
+#laFenetre{						/* Fenetre affichant l'amphi */
+	display:flex;				/* on passe en mode display flex */
+	display:none;				/* Pas affiché au départ */
+}
+
+.amphiPetite{					/* Image 50% de la largeur */
+	width:50%;					/* Largeur de l'image 50% de son conteneur */	
+}
+
+.amphiGrande{					/* Image 100% de la largeur */
+	width:100%;					/* Largeur de l'image 100% de son conteneur */	
+}

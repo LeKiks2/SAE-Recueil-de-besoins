@@ -1,196 +1,215 @@
 <!DOCTYPE html>
 <html lang="fr">
-	<head> <!-- Attentes vis-à-vis de l'entreprise, nouvelles offres 2027 et coordonnées de contact -->
-		<meta charset="utf-8">
-		<title>SAE Exemples Javascript</title>
-		
-		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- Lien Feuille de style Bootstrap -->
-		
-		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" rel="stylesheet"> <!-- Lien Feuille de style FontAwesome -->
-	
-		<link rel="stylesheet" href="CSS/SiteWeb.css">
-	</head>
-	<body>
-		<div class="container">
-			<div class="row">
-				<div class="col-12 cadre">
-					<h1>Exemple redirection par un bouton</h1>
-					<button id="monBouton" class="btn btn-primary btn-lg btn-block">Cliquer ici pour être redirigé vers la page 2 </button> 
-					<br>
-				</div>
-			</div>
-			<br>
-			<div class="row">
-				<div class="col-12 cadre">
-					<h1>Montrer / Cacher des éléments</h1>
-				</div>
-				<div class="col-6 cadre">
-					<input type="checkbox" id="cboxVis" value="Visible" checked> Visible<br>
-					<input type="checkbox" id="cboxInVis" value="Invisible"> Invisible <br>
-				</div>
-				<div class="col-6 cadre">
-					<h1 id="aCacher1">Elément à cacher ou montrer 1</h1>
-				</div>
-				
-				<div class="col-6 cadre">
-					<input type="radio" id="raVis" name='VisInvisible' value="Visible" checked> Visible<br>
-					<input type="radio" id="raInVis" name='VisInvisible' value="Invisible"> Invisible <br>
-				</div>
-				<div class="col-6 cadre">
-					<h1 id="aCacher2">Elément à cacher ou montrer 2</h1>
-				</div>
-			</div>
-			
-			<!-- ******************************************************************* -->
-			<br>
-			<div class="row">
-				<div class="col-12 cadre">
-					<h1>Store</h1>
-				</div>
-				<div class="col-3 cadre">
-					<br>
-					<span class="btn btn-primary btn-block" ID="BTOuvre">Ouvre le store</span>
-					<br>
-				</div>
-				<div class="col-3 cadre">
-					<br>
-					<span class="btn btn-primary btn-block" ID="BTFerme">Ferme le store</span>
-					<br>
-				</div>
-				<div class="col-2 cadre">
-					<br>
-					<span class="btn btn-primary btn-block" ID="BTPetite">Petite</span>
-					<br>
-				</div>
-				<div class="col-2 cadre">
-					<br>
-					<span class="btn btn-primary btn-block" ID="BTGrande">Grande</span>
-					<br>
-				</div>
-				<div class="col-2 cadre">
-					<br>
-					<span class="btn btn-primary btn-block" ID="BTPivote"><i class="fas fa-sync-alt" ID="IconePivote"></i></span>
-					<br>
-				</div>
-				<div class="col-12 cadre" ID="laFenetre">
-					<img src="images/amphi.jpg" ID="amphi" class="amphiGrande" alt="Photo amphithéatre IUT Rodez">
-				</div>
-				
-			</div>
-			<!-- ******************************************************************* -->
-			
-			<br>
-			<div class="row">
-				<div class="col-12 cadre">
-					<h1>Agir sur le style</h1>
-				</div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recueil des besoins - Particuliers | Groupe Belet Isolation</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Votre feuille de style personnalisée -->
+    <link rel="stylesheet" href="CSS/SiteWeb.css">
+</head>
+<body>
 
-				<div class="col-4 cadre">
-					<h1> Couleur fond</h1>
-					<input type="radio" id="radCoulFondTransp" name='coulFond' value="Visible" checked> Fond Transparent<br>
-					<input type="radio" id="radCoulFondBleu" name='coulFond' value="Visible"> Fond Bleu<br>
-					<input type="radio" id="radCoulFondVert" name='coulFond' value="Invisible"> Fond Vert <br>
-				</div>
-				<div class="col-4 cadre">
-					<h1> Couleur police</h1>
-					<input type="radio" id="RadCoulPolNoire" name='coulPol' value="Visible" checked> Police Noire<br>
-					<input type="radio" id="RadCoulPolRouge" name='coulPol' value="Visible"> Police rouge<br>
-					<input type="radio" id="RadCoulPolJaune" name='coulPol' value="Invisible"> Police jaune <br>
-				</div>
-				<div class="col-4 cadre">
-					<h1 id="chgStyle">Changement de style</h1>
-				</div>
-			</div>
-		
-			<br>
-			<div class="row">
-				<div class="col-12 cadre">
-					<h1>Test Formulaire avant envoi </h1>
-				</div>
+    <!-- Bandeau de navigation fixe -->
+    <header class="bandeau">
+        <div class="logos">
+            <img src="images/belet-logo.png" alt="Logo Groupe Belet Isolation">
+            <img src="images/rge.png" alt="Certification RGE">
+        </div>
+        <nav class="menu">
+            <a href="index.html">ACCUEIL</a>
+            <a href="#">NOS SERVICES ▾</a>
+            <a href="#">NOUS RECRUTONS</a>
+            <a href="#" class="btn-contact">CONTACT</a>
+        </nav>
+    </header>
 
-				
-				<div class="col-12  cadre">		
-					<h1>Formulaire d'inscription</h1>				
-					<form id="leFormulaire">
-						<div class="row">
-							<div class="col-md-6 mb-3">
-								<label for="leNom" id="labelLeNom" class="form-label">Nom :</label>
-								<input type="text" id="leNom" name="leNom" placeholder="Taper votre nom (Au moins 3 caractères)" class="form-control">
-							</div>
-							<div class="col-md-6 mb-3">
-								<label for="lePrenom" id="labelLePrenom" class="form-label">Prénom :</label>
-								<input type="text" id="lePrenom" name="lePrenom" placeholder="Taper votre Prénom (Au moins 3 caractères)" class="form-control">
-							</div>
-						</div>
+    <!-- Conteneur principal -->
+    <main class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="cadre cadreAGauche p-4 mb-5">
+                    <h1 class="text-center mb-2" style="color: #2b7a9b;">Votre projet d'isolation et de menuiserie</h1>
+                    <p class="text-center text-muted mb-4">Formulaire dédié aux particuliers — Obtenez une étude gratuite et personnalisée.</p>
 
-						<div class="row">
-							<div class="col-md-6 mb-3">
-								<label for="leMail" id="labelLeMail" class="form-label">Adresse mail :</label>
-								<input type="text" id="leMail" name="leMail" placeholder="Taper votre adresse mail (Format valide)" class="form-control">
-							</div>
-							<div class="col-md-6 mb-3">
-								<label for="pwd" id="labelpwd" class="form-label">Mot de passe :</label>
-								<input type="password" id="pwd" name="pwd" placeholder="Taper votre mot de passe (Minimum 8 caractères)" class="form-control">
-							</div>
-						</div>
+                    <form id="leFormulaire" novalidate>
 
-						<div class="row">
-							<div class="col-md-6 mb-3">
-								<label for="adresse" id="labelAdresse" class="form-label">Adresse :</label>
-								<input type="text" id="adresse" name="adresse" placeholder="Taper votre adresse postale (obligatoire)" class="form-control">
-							</div>
-							<div class="col-md-2 mb-3">
-								<label for="cdp" id="labelCdp" class="form-label">Code postal :</label>
-								<input type="text" id="cdp" name="cdp" placeholder="5 chiffres (Obligatoire)" class="form-control">
-							</div>
-							<div class="col-md-4 mb-3">
-								<label for="ville" id="labelVille" class="form-label">Ville :</label>
-								<input type="text" id="ville" name="ville" placeholder="Taper votre bureau distributeur" class="form-control">
-							</div>
-						</div>
+                        <!-- ÉTAPE 1 : Profil et Coordonnées -->
+                        <fieldset class="mb-4 p-3 border rounded bg-light">
+                            <legend class="w-auto px-2 fw-bold" style="color: #2b7a9b;">Étape 1 : Votre profil et vos coordonnées</legend>
 
-						<div class="row">
-							<div class="col-md-6 mb-3">
-								<label for="categorie" id="labelCategorie" class="form-label">Catégorie :</label>
-								<select id="categorie" name="categorie" class="form-select">
-									<option value="0">Choisir dans la liste</option>
-									<option value="1">Enfant</option>
-									<option value="2">Adulte</option>
-									<option value="3">Senior</option>
-								</select>
-							</div>
+                            <div class="mb-3">
+                                <label id="labelStatut" class="form-label d-block">Votre statut : <span class="ecritEnRouge">*</span></label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="statut" id="propOccupant" value="occupant">
+                                    <label class="form-check-label fw-normal" for="propOccupant">Propriétaire occupant</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="statut" id="propBailleur" value="bailleur">
+                                    <label class="form-check-label fw-normal" for="propBailleur">Propriétaire bailleur</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="statut" id="futurAcquereur" value="acquereur">
+                                    <label class="form-check-label fw-normal" for="futurAcquereur">Futur acquéreur / Autre</label>
+                                </div>
+                            </div>
 
-							<div class="col-md-6 mb-3">
-								<label class="form-label">Activités pratiquées :</label><br>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label id="labelLeNom" for="leNom" class="form-label">Nom et Prénom : <span class="ecritEnRouge">*</span></label>
+                                    <input type="text" class="form-control" id="leNom" placeholder="Ex : Jean Dupont">
+                                </div>
+                                <div class="col-md-6">
+                                    <label id="labelTel" for="telephone" class="form-label">Téléphone : <span class="ecritEnRouge">*</span></label>
+                                    <input type="tel" class="form-control" id="telephone" placeholder="Ex : 0612345678">
+                                </div>
+                                <div class="col-md-6">
+                                    <label id="labelLeMail" for="leMail" class="form-label">Adresse e-mail : <span class="ecritEnRouge">*</span></label>
+                                    <input type="email" class="form-control" id="leMail" placeholder="jean.dupont@exemple.fr">
+                                </div>
+                                <div class="col-md-6">
+                                    <label id="labelCommune" for="commune" class="form-label">Code postal et Commune : <span class="ecritEnRouge">*</span></label>
+                                    <input type="text" class="form-control" id="commune" placeholder="Ex : 12000 Rodez">
+                                </div>
+                            </div>
+                        </fieldset>
 
-								<div class="form-check form-check-inline">
-									<input type="checkbox" id="lecture" name="lecture" class="form-check-input">
-									<label for="lecture" class="form-check-label">Lecture</label>
-								</div>
+                        <!-- ÉTAPE 2 : Votre logement et votre projet -->
+                        <fieldset class="mb-4 p-3 border rounded bg-light">
+                            <legend class="w-auto px-2 fw-bold" style="color: #2b7a9b;">Étape 2 : Votre logement et votre projet</legend>
 
-								<div class="form-check form-check-inline">
-									<input type="checkbox" id="cinema" name="cinema" class="form-check-input">
-									<label for="cinema" class="form-check-label">Cinéma</label>
-								</div>
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label id="labelTypeBien" for="typeBien" class="form-label">Type de logement : <span class="ecritEnRouge">*</span></label>
+                                    <select class="form-select" id="typeBien">
+                                        <option value="0" selected>Sélectionner</option>
+                                        <option value="maison">Maison individuelle</option>
+                                        <option value="appartement">Appartement</option>
+                                        <option value="residence_secondaire">Résidence secondaire</option>
+                                    </select>
+                                </div>
 
-								<div class="form-check form-check-inline">
-									<input type="checkbox" id="sport" name="sport" class="form-check-input">
-									<label for="sport" class="form-check-label">Sport</label>
-								</div>
+                                <div class="col-md-6">
+                                    <label for="anciennete" class="form-label">Ancienneté du logement :</label>
+                                    <select class="form-select" id="anciennete">
+                                        <option value="selectionner" selected>Sélectionner</option>
+                                        <option value="moins_2">Moins de 2 ans</option>
+                                        <option value="2_15">Entre 2 et 15 ans</option>
+                                        <option value="plus_15">Plus de 15 ans</option>
+										<option value="inconnu">Inconnu</option>
+                                    </select>
+                                </div>
+                            </div>
 
-								<div class="form-check form-check-inline">
-									<input type="checkbox" id="rando" name="rando" class="form-check-input">
-									<label for="rando" class="form-check-label">Randonnées</label>
-								</div>
-							</div>
-						</div>
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label id="labelNature" class="form-label d-block">Nature du projet : <span class="ecritEnRouge">*</span></label>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="natureProjet" id="renovation" value="renovation">
+                                        <label class="form-check-label fw-normal" for="renovation">Rénovation énergétique</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="natureProjet" id="neuf" value="neuf">
+                                        <label class="form-check-label fw-normal" for="neuf">Construction neuve</label>
+                                    </div>
+                                </div>
 
-						<button type="submit" class="btn btn-primary w-100" id="submit">Valider le formulaire</button>
-					</form>
+                                <div class="col-md-6">
+                                    <label for="chauffage" class="form-label">Mode de chauffage principal actuel :</label>
+                                    <select class="form-select" id="chauffage">
+                                        <option value="" selected>Sélectionner</option>
+                                        <option value="electrique">Électrique</option>
+                                        <option value="gaz">Gaz</option>
+                                        <option value="fioul">Fioul</option>
+                                        <option value="bois">Bois / Granulés</option>
+                                        <option value="pac">Pompe à chaleur</option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+                            </div>
 
-				</div>
-			</div>
-		</div>
-		<script src="javascript/SAE_Javascript.js"></script> 
-	</body>
+                            <div class="mb-3">
+                                <label id="labelPrestations" class="form-label d-block">Prestations souhaitées : <span class="ecritEnRouge">*</span></label>
+                                <div class="form-check">
+                                    <input class="form-check-input prestation-cb" type="checkbox" id="ite" value="ite">
+                                    <label class="form-check-label fw-normal" for="ite">Isolation thermique par l'extérieur (ITE : bardage ou enduit/crépis)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input prestation-cb" type="checkbox" id="iti" value="iti">
+                                    <label class="form-check-label fw-normal" for="iti">Isolation thermique par l'intérieur (ITI)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input prestation-cb" type="checkbox" id="combles" value="combles">
+                                    <label class="form-check-label fw-normal" for="combles">Isolation des combles</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input prestation-cb" type="checkbox" id="menuiseries" value="menuiseries">
+                                    <label class="form-check-label fw-normal" for="menuiseries">Menuiseries (fenêtres, portes, volets)</label>
+                                </div>
+
+                                <!-- Bloc affiché par le JavaScript si "Menuiseries" est coché -->
+                                <div id="blocDetailsMenuiseries" class="ms-4 mt-2" style="display: none;">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="fenetres" value="fenetres">
+                                        <label class="form-check-label fw-normal" for="fenetres">Fenêtres</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="portes" value="portes">
+                                        <label class="form-check-label fw-normal" for="portes">Porte d'entrée</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="volets" value="volets">
+                                        <label class="form-check-label fw-normal" for="volets">Volets</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- ÉTAPE 3 : Précisions -->
+                        <fieldset class="mb-4 p-3 border rounded bg-light">
+                            <legend class="w-auto px-2 fw-bold" style="color: #2b7a9b;">Étape 3 : Précisions sur votre demande</legend>
+
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label id="labelSurface" for="surface" class="form-label">Surface estimée (m²) :</label>
+                                    <input type="number" class="form-control" id="surface" placeholder="Ex : 100">
+                                </div>
+                                <div class="col-md-6">
+                                    <label id="labelDelai" for="delai" class="form-label">Délai souhaité : <span class="ecritEnRouge">*</span></label>
+                                    <select class="form-select" id="delai">
+                                        <option value="0" selected>Sélectionner</option>
+                                        <option value="urgent">Dès que possible</option>
+                                        <option value="3_mois">Dans les 3 mois</option>
+                                        <option value="6_mois">Dans les 6 mois</option>
+                                        <option value="plus_tard">Plus tard</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label id="labelDocuments" for="documents" class="form-label">Photos ou documents (10 Mo maximum par fichier) :</label>
+                                <input type="file" class="form-control" id="documents" multiple>
+                            </div>
+
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="rgpd">
+                                <label id="labelRgpd" class="form-check-label" for="rgpd">J'accepte que mes données soient utilisées pour traiter ma demande. <span class="ecritEnRouge">*</span></label>
+                            </div>
+                        </fieldset>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+                        </div>
+
+                        <div id="zoneMessage" class="mt-3"></div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="javascript/SAE_Javascript.js"></script>
+</body>
 </html>

@@ -6,158 +6,162 @@ body {
 }
 
 .container {
-  margin-top: 120px;
+	margin-top: 120px;
 }
-
 
 /* Bandeau pleine largeur collé en haut sans modifier le body */
 .bandeau {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
 
-  /* Effet argenté semi-transparent + flou d'arrière-plan */
-  background-color: rgba(226, 232, 240, 0.75); /* Gris argenté à 75 % d'opacité */
-  backdrop-filter: blur(8px);                  /* Floute légèrement le fond derrière */
-  border-bottom: 1px solid rgba(255, 255, 255, 0.5); /* Reflet argenté en bas */
+	/* Effet argenté semi-transparent + flou d'arrière-plan */
+	background-color: rgba(226, 232, 240, 0.75); /* Gris argenté à 75 % d'opacité */
+	backdrop-filter: blur(8px);                  /* Floute légèrement le fond derrière */
+	border-bottom: 1px solid rgba(255, 255, 255, 0.5); /* Reflet argenté en bas */
 
-  padding: 15px 40px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  box-sizing: border-box;
-  z-index: 1000;
+	padding: 15px 40px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	box-sizing: border-box;
+	z-index: 1000;
 }
 
-
-
 .logos {
-  display: flex;
-  align-items: center;
-  gap: 20px;
+	display: flex;
+	align-items: center;
+	gap: 20px;
 }
 
 .logos img {
-  height: 55px;
-  width: auto;
+	height: 55px;
+	width: auto;
 }
 
 .menu {
-  display: flex;
-  align-items: center;
-  gap: 30px;
+	display: flex;
+	align-items: center;
+	gap: 30px;
 }
 
 .menu a {
-  text-decoration: none;
-  color: #1a1a1a;
-  font-weight: bold;
-  font-size: 14px;
+	text-decoration: none;
+	color: #1a1a1a;
+	font-weight: bold;
+	font-size: 14px;
 }
 
 .menu a.btn-contact {
-  background-color: #fabd56; /* Même jaune/orange que vos boutons */
-  color: #2b7a9b;
-  padding: 12px 24px;
-  border-radius: 12px;
+	background-color: #fabd56;
+	color: #2b7a9b;
+	padding: 12px 24px;
+	border-radius: 12px;
 }
 
 .menu a.btn-contact:hover {
-  background-color: #f5cd3d;
+	background-color: #f5cd3d;
 }
-
-
 
 .rouge {
-	background-color:red;
+	background-color: red;
 }
-.ecritEnRouge {color:red;}
+
+.ecritEnRouge {
+	color: red;
+}
 
 /* 1. Règle la taille globale du tableau (et le centre) */
 table {
-  width: 100%;
-  max-width: 700px;
-  margin: 120px auto 0 auto; /* Passe de 70px à 120px pour laisser un espace visible */
-  background-color: white;
-  border-radius: 6px;
+	width: 100%;
+	max-width: 700px;
+	margin: 120px auto 0 auto;
+	background-color: white;
+	border-radius: 6px;
 }
 
-
-
-/* 2. Règle uniquement l'intérieur des cases (sans casser le tableau) */
+/* 2. Règle uniquement l'intérieur des cases */
 .cadre {
-  border: 2px solid black;
-  background-color: white;
-  border-radius: 6px;
-  text-align: center;
-  box-shadow: 2px 2px 5px;
-  line-height: 1.3;   /* Hauteur de ligne compacte */
-  padding: 10px 15px; /* Espace intérieur réduit */
+	border: 2px solid black;
+	background-color: white;
+	border-radius: 6px;
+	text-align: center;
+	box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+	line-height: 1.4;
+	padding: 15px 20px;
 }
 
 /* 3. Réduit la taille des titres dans les cases */
 .cadre h1, .cadre h2, .cadre h3 {
-  margin: 4px 0;
-  font-size: 1.2em;
+	margin: 4px 0;
+	font-size: 1.3em;
 }
 
+/* Bouton principal aux couleurs du Groupe Belet */
 .btn-primary {
-  background-color: #fabd56 !important; /* Votre couleur (ex: orange) */
-  border-color: #fabd56 !important;
+	background-color: #fabd56 !important;
+	border-color: #fabd56 !important;
+	color: #2b7a9b !important;
+	font-weight: bold;
 }
 
-
-.policeNoire {					/* Réglage police noire */
-	color:black;
+.btn-primary:hover {
+	background-color: #f5cd3d !important;
+	border-color: #f5cd3d !important;
 }
 
-.policeRouge {					/* Réglage police rouge */
-	color:#59bce3;
+.policeNoire {
+	color: black;
 }
 
-.policeJaune {					/* Réglage police jaune */
-	color:yellow;
+/* Utilisée par le JS pour signaler une erreur sur un label */
+.policeRouge {
+	color: red;
 }
 
-.fondTransparent {				/* Réglage fond Transparent */
-	background-color:#34DED4;
-}
-.fondVert {						/* Réglage fond vert */
-	background-color:green;
+.policeJaune {
+	color: yellow;
 }
 
-.fondBleu {						/* Réglage fond bleu */
-	background-color:blue;
+.fondTransparent {
+	background-color: #34DED4;
 }
 
-.cadreAGauche {					/* Cadrage à gauche du texte */
-	text-align:left;
+.fondVert {
+	background-color: green;
 }
 
-.cadreADroite {					/* Cadrage à droite du texte */
-	text-align:right;
+.fondBleu {
+	background-color: blue;
 }
 
-label{
-	font-weight:bold;			/* Gras sur les labels */
-	font-size:1,5em;			/* taille police */
+.cadreAGauche {
+	text-align: left;
 }
 
-.alignerVerticalHaut{
-	vertical-align:top;
+.cadreADroite {
+	text-align: right;
 }
 
-#laFenetre{						/* Fenetre affichant l'amphi */
-	display:flex;				/* on passe en mode display flex */
-	display:none;				/* Pas affiché au départ */
+label {
+	font-weight: bold;
+	font-size: 1.05em;
 }
 
-.amphiPetite{					/* Image 50% de la largeur */
-	width:50%;					/* Largeur de l'image 50% de son conteneur */	
+.alignerVerticalHaut {
+	vertical-align: top;
 }
 
-.amphiGrande{					/* Image 100% de la largeur */
-	width:100%;					/* Largeur de l'image 100% de son conteneur */	
+#laFenetre {
+	display: none;
+}
+
+.amphiPetite {
+	width: 50%;
+}
+
+.amphiGrande {
+	width: 100%;
 }

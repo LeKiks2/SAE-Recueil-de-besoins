@@ -280,15 +280,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
 		if (testFormulaire()) {
 			zoneMessage.className = "alert alert-success mt-3";
-			zoneMessage.textContent = "Votre demande a bien été validée ! Un conseiller du Groupe Belet Isolation vous recontactera sous 48h.";
+			zoneMessage.textContent = "Votre demande a bien été validée ! Un conseiller du Groupe Belet Isolation vous recontactera très bientot.";
 			monFormulaire.reset();
 			DOMAnimations.slideUp(blocMenuiseries, 300);
+			zoneMessage.scrollIntoView({ behavior: "smooth", block: "center" });
 		} else {
-			zoneMessage.className = "alert alert-danger mt-3";
-			zoneMessage.textContent = "Merci de remplir ou corriger : " + champsManquants.join(', ') + " (indiqués en rouge ci-dessus).";
+			zoneMessage.className = "";   // On efface un ancien message de réussite
+			zoneMessage.textContent = "";
+			// Fenêtre d'alerte avec la liste des champs à remplir ou corriger
+			alert("Merci de remplir ou corriger :\n- " + champsManquants.join("\n- "));
 		}
-
-		zoneMessage.scrollIntoView({ behavior: "smooth", block: "center" });
 	});
 
 });

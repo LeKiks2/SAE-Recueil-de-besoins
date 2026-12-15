@@ -31,13 +31,21 @@
         <div class="row justify-content-center">
             <div class="col-lg-9">
                 <div class="cadre cadreAGauche p-4 mb-5">
-                    <h1 class="text-center mb-2">Votre projet d'isolation et de menuiserie</h1>
+                    <h1 class="text-center mb-2 policeBleu">Votre projet d'isolation et de menuiserie</h1>
                     <p class="text-center text-muted mb-4">Formulaire dédié aux particuliers — Obtenez une étude gratuite et personnalisée.</p>
 
-                    <form id="leFormulaire" novalidate>
+                    <!-- Timeline : une ligne <li> par bloc (fieldset class="etape"), dans le même ordre -->
+<ol class="timeline">
+<li><span class="rond">1</span><br>Coordonnées</li>
+<li><span class="rond">2</span><br>Projet</li>
+<li><span class="rond">3</span><br>Budget</li>
+<li><span class="rond">4</span><br>Validation</li>
+</ol>
+
+<form id="leFormulaire" novalidate>
 
                         <!--Profil et Coordonnées -->
-                        <fieldset class="mb-4 p-3 border rounded bg-light">
+                        <fieldset class="mb-4 p-3 border rounded bg-light etape">
                             <legend class="w-auto px-2 fw-bold">Votre profil et vos coordonnées</legend>
 
                             <div class="row g-3">
@@ -61,7 +69,7 @@
                         </fieldset>
 
                         <!--Votre bâtiment et votre projet -->
-<fieldset class="mb-4 p-3 border rounded bg-light">
+<fieldset class="mb-4 p-3 border rounded bg-light etape">
 <legend class="w-auto px-2 fw-bold">Votre bâtiment et votre projet</legend>
 <div class="mb-3">
 <label id="labelTypeBien" for="typeBien" class="form-label d-block">Type de bâtiment : <span class="ecritEnRouge">*</span></label>
@@ -169,7 +177,7 @@
 </div>
 </fieldset>
 <!--Budget, aides et calendrier -->
-<fieldset class="mb-4 p-3 border rounded bg-light">
+<fieldset class="mb-4 p-3 border rounded bg-light etape">
 <legend class="w-auto px-2 fw-bold">Budget, aides et calendrier</legend>
 <div class="mb-3">
 <label id="labelDelai" for="delai" class="form-label d-block">Délai souhaité pour les travaux : <span class="ecritEnRouge">*</span></label>
@@ -240,10 +248,10 @@
 </div>
 </fieldset>
 <!--Pièces jointes et validation -->
-<fieldset class="mb-4 p-3 border rounded bg-light">
+<fieldset class="mb-4 p-3 border rounded bg-light etape">
 <legend class="w-auto px-2 fw-bold">Pièces jointes et validation</legend>
 <div class="mb-3">
-<label id="labelDocuments" for="documents" class="form-label">Documents (photos, plans, CCTP, DPE...) : PDF, JPG, PNG, 10 Mo max par fichier, glisser-déposer possible</label>
+<label id="labelDocuments" for="documents" class="form-label">Documents (photos, plans, CCTP, DPE...) : PDF, JPG, PNG, 10 Mo max par fichier</label>
 <input type="file" class="form-control" id="documents" accept=".pdf,.jpg,.png" multiple>
 </div>
 <div class="form-check mb-3">
@@ -262,5 +270,6 @@
 </main>
 
 <script src="javascript/SAE_Javascript.js"></script>
+<script src="javascript/timeline.js"></script>
 </body>
 </html>

@@ -1,0 +1,29 @@
+html {
+  scroll-padding-top: 130px;
+}
+
+/* TODO: Définir tes variables de couleurs (:root) pour le fond sombre et l'accent turquoise */
+
+body {
+  margin: 0;
+  background: #081012;
+  color: #f2f6f7;
+  font-family: system-ui, sans-serif;
+}
+
+.choix-profil {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  /* TODO: Passer en grid 2 colonnes sur desktop et 1 colonne sur mobile */
+}
+
+.carte {
+  flex: 1;
+  padding: 24px;
+  background: #0c171a;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 12px;
+  /* TODO: Styliser le survol (:hover), la transition et le mise en avant */
+}

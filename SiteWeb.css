@@ -36,7 +36,7 @@ body {
 	gap: 20px;
 }
 
-.logos img {
+.logosbandeau {
 	height: 55px;
 	width: auto;
 }
@@ -141,17 +141,22 @@ table {
 	background-color: blue;
 }
 
-.cadreAGauche {
+.cadreGauche {
 	text-align: left;
 }
 
-.cadreADroite {
+.cadreDroite {
 	text-align: right;
 }
 
 label {
 	font-weight: bold;
 	font-size: 1.05em;
+}
+
+/* Titre des champs du formulaire (classe txtetiquette dans le HTML) */
+.txtetiquette {
+	font-weight: bold;
 }
 
 .alignerVerticalHaut {

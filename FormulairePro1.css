@@ -1,11 +1,8 @@
-/* ===== Ajouts pour le formulaire étape 1 (à charger après SiteWeb.css) ===== */
-
-/* Le bandeau est fixe : on évite qu'il masque un champ qui reçoit le focus */
 html {
   scroll-padding-top: 130px;
 }
 
-/* Texte foncé sur le bouton jaune (meilleur contraste que le bleu) */
+/* Texte foncé sur le bouton jaune */
 .btn-primary,
 .btn-primary:hover,
 .btn-primary:focus {
@@ -18,7 +15,7 @@ html {
   outline-offset: 2px;
 }
 
-/* Messages d'erreur : texte + gras, pas seulement la couleur */
+/* Messages d'erreur*/
 .erreur-champ {
   color: #b00020;
   font-weight: bold;
@@ -46,7 +43,7 @@ html {
 }
 
 
-/* ===== Cartes « compétences » : case à cocher masquée (btn-check) + étiquette cliquable ===== */
+/*Cartes « compétences case à cocher*/
 .carte-competence {
   position: relative;
   display: flex;
@@ -75,7 +72,7 @@ html {
   background-color: #eef6fa;
 }
 
-/* Sélectionnée : le fond reste blanc, la carte grossit, le contour devient jaune */
+/* Sélectionnée le fond reste blanc, la carte grossit, le contour devient jaune */
 .btn-check:checked + .carte-competence {
   background-color: #fff;
   border-color: #fabd56;
@@ -83,14 +80,6 @@ html {
   transform: scale(1.06);
 }
 
-/* Pas d'animation pour les personnes qui l'ont désactivée dans leur système */
-@media (prefers-reduced-motion: reduce) {
-  .carte-competence {
-    transition: none;
-  }
-}
-
-/* Focus clavier visible sur la carte (la vraie case est masquée) */
 .btn-check:focus-visible + .carte-competence {
   outline: 3px solid #1a1a1a;
   outline-offset: 2px;
@@ -126,7 +115,7 @@ html {
 }
 
 .frise-numero {
-  position: relative; /* passe devant le trait */
+  position: relative;
   z-index: 1;
   display: flex;
   align-items: center;
@@ -144,7 +133,7 @@ html {
   margin-top: 6px;
 }
 
-/* Étape en cours : pastille bleue pleine + titre en gras (pas seulement une couleur) */
+/* Étape frise s*/
 .frise-etape-active {
   color: #1a1a1a;
   font-weight: bold;

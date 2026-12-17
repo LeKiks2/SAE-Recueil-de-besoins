@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Étape 3 : Budget, aides et calendrier | Groupe Belet Isolation</title>
+
+		<!-- Feuilles de style -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="CSS/SiteWeb.css">
+		<link rel="stylesheet" href="CSS/FormulairePro1.css">
+	</head>
+	<body>
+
+		<!-- Bandeau de navigation fixe -->
+		<header class="bandeau">
+			<div class="logos">
+				<img src="images/belet-logo.png" class="logosbandeau" alt="Logo Groupe Belet Isolation">
+				<img src="images/rge.png" class="logosbandeau" alt="Certification RGE">
+			</div>
+			<nav class="menu">
+				<a href="index.html">ACCUEIL</a>
+				<a href="attentes-2027.html">PARTICULIERS</a>
+				<a href="professionnels.html">PROFESSIONNELS</a>
+				<a href="#">NOUS RECRUTONS</a>
+				<a href="#" class="btn-contact">CONTACT</a>
+			</nav>
+		</header>
+
+		<!-- Conteneur principal -->
+		<main class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-9">
+					<div class="cadre cadreGauche p-4 mb-5">
+						<h1 class="text-center mb-2 policeBleu">Étape 3 : Budget, aides et calendrier</h1>
+						<p class="text-center text-muted mb-4">Tous les champs de cette étape sont facultatifs.</p>
+
+						<!-- Frise des étapes : l'étape en cours porte la classe frise-etape-active et aria-current="step" -->
+						<ol class="frise" role="list" aria-label="Étapes du formulaire">
+							<li class="frise-etape">
+								<span class="frise-numero">1</span>
+								<span class="frise-titre">Organisme et contact</span>
+							</li>
+							<li class="frise-etape">
+								<span class="frise-numero">2</span>
+								<span class="frise-titre">Votre bâtiment et votre projet</span>
+							</li>
+							<li class="frise-etape frise-etape-active" aria-current="step">
+								<span class="frise-numero">3</span>
+								<span class="frise-titre">Budget, aides et calendrier <span class="visually-hidden">(étape en cours)</span></span>
+							</li>
+							<li class="frise-etape">
+								<span class="frise-numero">4</span>
+								<span class="frise-titre">Pièces jointes et validation</span>
+							</li>
+						</ol>
+
+						<form id="leFormulaire" novalidate>
+
+							<!-- Affichage des erreurs globales -->
+							<div id="resumeErreurs" class="alert alert-danger mb-4" role="alert" tabindex="-1" hidden></div>
+
+							<!-- Votre budget -->
+							<fieldset class="mb-4 p-3 border rounded bg-light">
+								<legend class="w-auto px-2 fw-bold policeBleu">Votre budget</legend>
+
+								<div class="mb-3">
+									<label for="budget" id="labelBudget" class="form-label txtetiquette">Enveloppe budgétaire envisagée :</label>
+									<select id="budget" name="budget" class="form-select">
+										<option value="">Choisir dans la liste</option>
+										<option value="moins-5000">Moins de 5 000 €</option>
+										<option value="5000-15000">De 5 000 € à 15 000 €</option>
+										<option value="15000-50000">De 15 000 € à 50 000 €</option>
+										<option value="plus-50000">Plus de 50 000 €</option>
+										<option value="non-defini">Budget non défini / En attente de chiffrage</option>
+									</select>
+									<p class="aide-champ">Facultatif.</p>
+								</div>
+							</fieldset>
+
+							<!-- Vos aides et financements -->
+							<fieldset class="mb-4 p-3 border rounded bg-light">
+								<legend class="w-auto px-2 fw-bold policeBleu">Vos aides et financements</legend>
+
+								<fieldset id="groupeAides" class="mb-3">
+									<legend id="labelAides" class="fs-6 fw-bold">Aides financières envisagées</legend>
+									<div class="form-check">
+										<input type="checkbox" id="aideMaPrimeRenov" name="aides" value="maprimerenov" class="form-check-input">
+										<label for="aideMaPrimeRenov" class="form-check-label">MaPrimeRénov'</label>
+									</div>
+									<div class="form-check">
+										<input type="checkbox" id="aideCee" name="aides" value="cee" class="form-check-input">
+										<label for="aideCee" class="form-check-label">Primes CEE (Certificats d'Économies d'Énergie)</label>
+									</div>
+									<div class="form-check">
+										<input type="checkbox" id="aideEcoPtz" name="aides" value="eco-ptz" class="form-check-input">
+										<label for="aideEcoPtz" class="form-check-label">Éco-PTZ (Éco-prêt à taux zéro)</label>
+									</div>
+									<p class="aide-champ">Facultatif.</p>
+								</fieldset>
+
+								<fieldset id="groupeDispositifs" class="mb-3">
+									<legend id="labelDispositifs" class="fs-6 fw-bold">Dispositifs de financement ou subventions visés</legend>
+									<div class="form-check">
+										<input type="checkbox" id="dispositifCeeTertiaire" name="dispositifs" value="cee-tertiaire-industrie" class="form-check-input">
+										<label for="dispositifCeeTertiaire" class="form-check-label">Primes CEE Tertiaire / Industrie</label>
+									</div>
+									<div class="form-check">
+										<input type="checkbox" id="dispositifSubventions" name="dispositifs" value="subventions-publiques" class="form-check-input">
+										<label for="dispositifSubventions" class="form-check-label">Subventions publiques (Région Occitanie, ADEME, Fonds Chaleur...)</label>
+									</div>
+									<div class="form-check">
+										<input type="checkbox" id="dispositifFonds" name="dispositifs" value="fonds-propres-bancaire" class="form-check-input">
+										<label for="dispositifFonds" class="form-check-label">Fonds propres / Financement bancaire</label>
+									</div>
+									<div class="form-check">
+										<input type="checkbox" id="dispositifAppelOffres" name="dispositifs" value="appel-offres-marche-public" class="form-check-input">
+										<label for="dispositifAppelOffres" class="form-check-label">Appel d'offres / Marché public</label>
+									</div>
+									<p class="aide-champ">Facultatif.</p>
+								</fieldset>
+							</fieldset>
+
+							<div class="text-center">
+								<button type="submit" class="btn btn-primary btn-lg" id="submit">Valider l'étape 3</button>
+							</div>
+
+							<div id="confirmation" class="alert alert-success mt-3" role="status" tabindex="-1" hidden></div>
+
+						</form>
+					</div>
+				</div>
+			</div>
+		</main>
+
+
+		<footer class="pied-page">
+			<div class="pied-page-contenu">
+				<div class="pied-page-identite">
+					<img src="images/belet-logo.png" alt="Groupe Belet Isolation" class="pied-page-logo">
+					<p>Groupe Belet Isolation</p>
+					<span>Le confort de votre bâtiment, la performance dans la durée.</span>
+				</div>
+				<div class="pied-page-navigation">
+					<h2>Navigation</h2>
+					<a href="index.html">Accueil</a>
+					<a href="attentes-2027.html">Particuliers</a>
+					<a href="professionnels.html">Professionnels</a>
+					<a href="#">Nous recrutons</a>
+					<a href="#">Contact</a>
+				</div>
+				<div class="pied-page-engagement">
+					<h2>Nos engagements</h2>
+					<p>Des solutions d’isolation pensées pour améliorer le confort et la performance énergétique de vos bâtiments.</p>
+					<img src="images/rge.png" alt="Certification RGE" class="pied-page-rge">
+				</div>
+			</div>
+			<div class="pied-page-bas">
+				<span>© Groupe Belet Isolation</span>
+			</div>
+		</footer>
+
+		<script src="javascript/FormulairePro3.js" defer></script>
+	</body>
+</html>
